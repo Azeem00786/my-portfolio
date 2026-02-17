@@ -1,0 +1,823 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Biotechnology student portfolio — showcasing research, lab skills, and computational biology projects."
+    />
+    <title>BioTech Portfolio | Aspiring Biotechnologist</title>
+
+    <!-- Fonts & Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- Favicon (DNA emoji as SVG) -->
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧬</text></svg>"
+    />
+  </head>
+  <body>
+    <!-- ========== PRELOADER ========== -->
+    <div class="preloader" id="preloader">
+      <div class="preloader-dna"><span></span><span></span><span></span></div>
+    </div>
+
+    <!-- ========== NAVIGATION ========== -->
+    <nav class="navbar" id="navbar">
+      <div class="container">
+        <a href="#hero" class="nav-logo">
+          <span class="logo-icon">🧬</span> BioPort
+        </a>
+        <div class="nav-links" id="navLinks">
+          <a href="#hero" class="active">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Toggle navigation"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section class="hero" id="hero">
+      <canvas id="particles-canvas"></canvas>
+
+      <!-- DNA decoration -->
+      <div class="dna-decoration" aria-hidden="true">
+        <div class="dna-strand">
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="line"></div>
+          <div class="line"></div>
+          <div class="line"></div>
+          <div class="line"></div>
+          <div class="line"></div>
+          <div class="line"></div>
+          <div class="line"></div>
+          <div class="line"></div>
+          <div class="line"></div>
+          <div class="line"></div>
+          <div class="line"></div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <i class="fas fa-dna"></i> Biotechnology Student
+          </div>
+
+          <h1>
+            Hi, I'm
+            <span class="hero-name">Alex Sharma</span>
+          </h1>
+          <p class="hero-subtitle">
+            Aspiring Biotechnologist &amp; Computational Biologist
+          </p>
+          <p class="hero-description">
+            Passionate about merging wet-lab expertise with computational tools
+            to drive innovation in genomics, drug discovery, and bioprocess
+            engineering. Currently pursuing B.Tech in Biotechnology.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">
+              <i class="fas fa-microscope"></i> View My Work
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              <i class="fas fa-paper-plane"></i> Get In Touch
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <div class="stat-number">
+                <span class="counter" data-target="12">0</span>+
+              </div>
+              <div class="stat-label">Projects</div>
+            </div>
+            <div class="hero-stat">
+              <div class="stat-number">
+                <span class="counter" data-target="3">0</span>+
+              </div>
+              <div class="stat-label">Research Papers</div>
+            </div>
+            <div class="hero-stat">
+              <div class="stat-number">
+                <span class="counter" data-target="500">0</span>+
+              </div>
+              <div class="stat-label">Lab Hours</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-indicator">
+        <div class="scroll-mouse"></div>
+        <span>Scroll</span>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT SECTION ========== -->
+    <section class="about section-padding" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">About Me</span>
+          <h2>
+            Driven by <span class="gradient-text">Science & Innovation</span>
+          </h2>
+          <p>A curious mind at the intersection of biology and technology</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-image-wrapper reveal-left">
+            <div class="about-image">
+              <img
+                src="assets/about-lab.png"
+                alt="Biotechnology laboratory environment"
+                loading="lazy"
+              />
+            </div>
+            <div class="about-image-border"></div>
+            <div class="about-float-card">
+              <i class="fas fa-award"></i>
+              <div class="float-text">
+                Dean's List
+                <small>Academic Excellence</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-content reveal-right">
+            <h3>Bridging Biology &amp; Technology</h3>
+            <p>
+              I'm a B.Tech Biotechnology student with a deep passion for
+              understanding life at the molecular level and leveraging
+              technology to solve real-world problems in healthcare and
+              agriculture.
+            </p>
+            <p>
+              My journey spans from hands-on wet-lab experiments — running PCR,
+              CRISPR gene editing, and cell culture protocols — to computational
+              analysis using Python, R, and bioinformatics pipelines. I believe
+              the future of biotechnology lies in this powerful convergence.
+            </p>
+
+            <div class="about-details">
+              <div class="about-detail">
+                <i class="fas fa-graduation-cap"></i>
+                <div>
+                  <span>Degree</span>
+                  <strong>B.Tech Biotechnology</strong>
+                </div>
+              </div>
+              <div class="about-detail">
+                <i class="fas fa-university"></i>
+                <div>
+                  <span>University</span>
+                  <strong>Your University</strong>
+                </div>
+              </div>
+              <div class="about-detail">
+                <i class="fas fa-map-marker-alt"></i>
+                <div>
+                  <span>Location</span>
+                  <strong>India</strong>
+                </div>
+              </div>
+              <div class="about-detail">
+                <i class="fas fa-flask"></i>
+                <div>
+                  <span>Focus Area</span>
+                  <strong>Genomics & Drug Design</strong>
+                </div>
+              </div>
+            </div>
+
+            <a href="#" class="btn btn-primary" id="downloadCV">
+              <i class="fas fa-download"></i> Download CV
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SKILLS SECTION ========== -->
+    <section class="skills section-padding" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">My Skills</span>
+          <h2>
+            Lab &amp; <span class="gradient-text">Computational</span> Expertise
+          </h2>
+          <p>A unique blend of wet-lab techniques and data-driven approaches</p>
+        </div>
+
+        <div class="skills-grid reveal-stagger">
+          <!-- Lab Skills -->
+          <div class="skill-category">
+            <div class="skill-category-header">
+              <div class="skill-icon"><i class="fas fa-vial"></i></div>
+              <h3>Laboratory Skills</h3>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>PCR & qPCR</span>
+                <span class="skill-percent">92%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="92"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>CRISPR / Gene Editing</span>
+                <span class="skill-percent">85%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="85"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Cell & Tissue Culture</span>
+                <span class="skill-percent">88%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="88"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Protein Purification</span>
+                <span class="skill-percent">80%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="80"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Gel Electrophoresis</span>
+                <span class="skill-percent">95%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="95"></div>
+              </div>
+            </div>
+
+            <div class="tech-tags">
+              <span class="tech-tag">SDS-PAGE</span>
+              <span class="tech-tag">Western Blot</span>
+              <span class="tech-tag">ELISA</span>
+              <span class="tech-tag">Flow Cytometry</span>
+              <span class="tech-tag">Spectrophotometry</span>
+            </div>
+          </div>
+
+          <!-- Computational Skills -->
+          <div class="skill-category">
+            <div class="skill-category-header">
+              <div class="skill-icon"><i class="fas fa-laptop-code"></i></div>
+              <h3>Computational Skills</h3>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Python (BioPython)</span>
+                <span class="skill-percent">88%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="88"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>R / Bioconductor</span>
+                <span class="skill-percent">82%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="82"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Bioinformatics (BLAST, MEGA)</span>
+                <span class="skill-percent">90%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="90"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Molecular Docking (AutoDock)</span>
+                <span class="skill-percent">78%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="78"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Data Analysis & Visualization</span>
+                <span class="skill-percent">86%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="86"></div>
+              </div>
+            </div>
+
+            <div class="tech-tags">
+              <span class="tech-tag">NCBI Tools</span>
+              <span class="tech-tag">PyMOL</span>
+              <span class="tech-tag">Pandas</span>
+              <span class="tech-tag">Matplotlib</span>
+              <span class="tech-tag">Git / GitHub</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROJECTS SECTION ========== -->
+    <section class="projects section-padding" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Portfolio</span>
+          <h2>Featured <span class="gradient-text">Research Projects</span></h2>
+          <p>
+            Exploring the frontiers of genomics, drug design, and bioprocess
+            engineering
+          </p>
+        </div>
+
+        <div class="project-filters reveal">
+          <button class="filter-btn active" data-filter="all">
+            All Projects
+          </button>
+          <button class="filter-btn" data-filter="genomics">Genomics</button>
+          <button class="filter-btn" data-filter="drug-discovery">
+            Drug Discovery
+          </button>
+          <button class="filter-btn" data-filter="bioinformatics">
+            Bioinformatics
+          </button>
+          <button class="filter-btn" data-filter="bioprocess">
+            Bioprocess
+          </button>
+        </div>
+
+        <div class="projects-grid reveal-stagger">
+          <!-- Project 1 -->
+          <div class="project-card" data-category="genomics">
+            <div class="project-image">
+              <img
+                src="assets/crispr.png"
+                alt="CRISPR Off-Target Prediction Tool"
+                loading="lazy"
+              />
+              <span class="project-tag">Genomics</span>
+              <div class="project-image-overlay">
+                <div class="project-links">
+                  <a href="#" title="View Project"
+                    ><i class="fas fa-eye"></i
+                  ></a>
+                  <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>CRISPR Off-Target Prediction Tool</h3>
+              <p>
+                Developed a machine learning model to predict CRISPR-Cas9
+                off-target effects using deep learning on genomic sequence data.
+                Achieved 94% accuracy on benchmark datasets.
+              </p>
+              <div class="project-tech">
+                <span>Python</span>
+                <span>TensorFlow</span>
+                <span>BioPython</span>
+                <span>CRISPR</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="project-card" data-category="drug-discovery">
+            <div class="project-image">
+              <img
+                src="assets/docking.png"
+                alt="Protein–Ligand Docking Study"
+                loading="lazy"
+              />
+              <span class="project-tag">Drug Discovery</span>
+              <div class="project-image-overlay">
+                <div class="project-links">
+                  <a href="#" title="View Project"
+                    ><i class="fas fa-eye"></i
+                  ></a>
+                  <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>Protein–Ligand Docking Study</h3>
+              <p>
+                Performed computational docking of novel compounds against
+                SARS-CoV-2 main protease using AutoDock Vina. Identified 3
+                promising lead molecules for further in-vitro validation.
+              </p>
+              <div class="project-tech">
+                <span>AutoDock Vina</span>
+                <span>PyMOL</span>
+                <span>PDB</span>
+                <span>ADMET</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="project-card" data-category="bioinformatics">
+            <div class="project-image">
+              <img
+                src="assets/rnaseq.png"
+                alt="RNA-Seq Differential Expression Pipeline"
+                loading="lazy"
+              />
+              <span class="project-tag">Bioinformatics</span>
+              <div class="project-image-overlay">
+                <div class="project-links">
+                  <a href="#" title="View Project"
+                    ><i class="fas fa-eye"></i
+                  ></a>
+                  <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>RNA-Seq Differential Expression Pipeline</h3>
+              <p>
+                Built an end-to-end RNA-Seq analysis pipeline for comparing gene
+                expression profiles in breast cancer tissue vs. normal tissue
+                using DESeq2 and STAR aligner.
+              </p>
+              <div class="project-tech">
+                <span>R</span>
+                <span>DESeq2</span>
+                <span>STAR</span>
+                <span>ggplot2</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4 -->
+          <div class="project-card" data-category="bioprocess">
+            <div class="project-image">
+              <img
+                src="assets/fermentation.png"
+                alt="Fermentation Process Optimization"
+                loading="lazy"
+              />
+              <span class="project-tag">Bioprocess</span>
+              <div class="project-image-overlay">
+                <div class="project-links">
+                  <a href="#" title="View Project"
+                    ><i class="fas fa-eye"></i
+                  ></a>
+                  <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>Fermentation Process Optimization</h3>
+              <p>
+                Optimized media composition and process parameters for
+                recombinant protein production in E. coli using Response Surface
+                Methodology (RSM) — achieving 2.3× yield improvement.
+              </p>
+              <div class="project-tech">
+                <span>RSM</span>
+                <span>DOE</span>
+                <span>HPLC</span>
+                <span>Minitab</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 5 -->
+          <div class="project-card" data-category="genomics">
+            <div class="project-image">
+              <img
+                src="assets/singlecell.png"
+                alt="Single-Cell RNA-Seq Clustering"
+                loading="lazy"
+              />
+              <span class="project-tag">Genomics</span>
+              <div class="project-image-overlay">
+                <div class="project-links">
+                  <a href="#" title="View Project"
+                    ><i class="fas fa-eye"></i
+                  ></a>
+                  <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>Single-Cell RNA-Seq Clustering</h3>
+              <p>
+                Applied Seurat-based clustering to single-cell RNA-seq data to
+                identify novel cell subpopulations in tumor microenvironment,
+                revealing 5 distinct immune cell types.
+              </p>
+              <div class="project-tech">
+                <span>R</span>
+                <span>Seurat</span>
+                <span>UMAP</span>
+                <span>scRNA-seq</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 6 -->
+          <div class="project-card" data-category="drug-discovery">
+            <div class="project-image">
+              <img
+                src="assets/qsar.png"
+                alt="QSAR Model for Antimicrobial Peptides"
+                loading="lazy"
+              />
+              <span class="project-tag">Drug Discovery</span>
+              <div class="project-image-overlay">
+                <div class="project-links">
+                  <a href="#" title="View Project"
+                    ><i class="fas fa-eye"></i
+                  ></a>
+                  <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>QSAR Model for Antimicrobial Peptides</h3>
+              <p>
+                Built QSAR models using Random Forest and XGBoost to predict
+                antimicrobial activity of synthetic peptides. Screened 10,000+
+                virtual candidates to shortlist top 50.
+              </p>
+              <div class="project-tech">
+                <span>scikit-learn</span>
+                <span>RDKit</span>
+                <span>QSAR</span>
+                <span>XGBoost</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== EXPERIENCE / TIMELINE ========== -->
+    <section class="experience section-padding" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Experience</span>
+          <h2>
+            Research &amp; <span class="gradient-text">Academic Journey</span>
+          </h2>
+          <p>
+            Hands-on experience in laboratories, research internships, and
+            academic milestones
+          </p>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">Jan 2026 — Present</span>
+              <h3>Research Intern — Computational Genomics</h3>
+              <h4>National Institute of Biomedical Genomics</h4>
+              <p>
+                Working on single-cell transcriptomics analysis to identify gene
+                regulatory networks in autoimmune diseases. Developing custom R
+                pipelines for multi-omics data integration.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">Jun 2025 — Dec 2025</span>
+              <h3>Summer Research Fellow</h3>
+              <h4>Indian Institute of Science (IISc), Bangalore</h4>
+              <p>
+                Conducted molecular docking and MD simulation studies on novel
+                kinase inhibitors. Published findings in a peer-reviewed
+                journal. Gained expertise in structural bioinformatics.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">Aug 2024 — May 2025</span>
+              <h3>Lab Assistant — Microbiology Lab</h3>
+              <h4>University Biotechnology Department</h4>
+              <p>
+                Assisted in undergraduate microbiology practicals. Maintained
+                aseptic technique, prepared media, and trained 60+ students in
+                DNA extraction and gel electrophoresis protocols.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">Aug 2022</span>
+              <h3>B.Tech Biotechnology — Started</h3>
+              <h4>Your University Name</h4>
+              <p>
+                Began undergraduate studies with focus on molecular biology,
+                genetics, biochemistry, and computational biology. Active member
+                of the Biotech Society and Bioinformatics Club.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT SECTION ========== -->
+    <section class="contact section-padding" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Get In Touch</span>
+          <h2>Let's <span class="gradient-text">Connect</span></h2>
+          <p>
+            Interested in collaboration, research opportunities, or just science
+            talk? Reach out!
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal-left">
+            <h3>Let's work together</h3>
+            <p>
+              I'm always open to discussing new research projects, collaboration
+              opportunities, or connecting with fellow scientists and biotech
+              enthusiasts.
+            </p>
+
+            <div class="contact-cards">
+              <div class="contact-card">
+                <div class="card-icon"><i class="fas fa-envelope"></i></div>
+                <div class="card-text">
+                  <span>Email</span>
+                  <strong>alex.sharma@email.com</strong>
+                </div>
+              </div>
+              <div class="contact-card">
+                <div class="card-icon">
+                  <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <div class="card-text">
+                  <span>Location</span>
+                  <strong>New Delhi, India</strong>
+                </div>
+              </div>
+              <div class="contact-card">
+                <div class="card-icon"><i class="fas fa-phone"></i></div>
+                <div class="card-text">
+                  <span>Phone</span>
+                  <strong>+91 98765 43210</strong>
+                </div>
+              </div>
+            </div>
+
+            <div class="social-links">
+              <a href="#" title="LinkedIn" aria-label="LinkedIn"
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
+              <a href="#" title="GitHub" aria-label="GitHub"
+                ><i class="fab fa-github"></i
+              ></a>
+              <a href="#" title="ResearchGate" aria-label="ResearchGate"
+                ><i class="fab fa-researchgate"></i
+              ></a>
+              <a href="#" title="ORCID" aria-label="ORCID"
+                ><i class="fab fa-orcid"></i
+              ></a>
+              <a href="#" title="Twitter / X" aria-label="Twitter"
+                ><i class="fab fa-x-twitter"></i
+              ></a>
+            </div>
+          </div>
+
+          <form class="contact-form reveal-right" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="John Doe"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="email">Your Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="john@example.com"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input
+                type="text"
+                id="subject"
+                name="subject"
+                placeholder="Research Collaboration"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                placeholder="Tell me about your project or idea..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary form-submit">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <p class="footer-text">
+            © 2026 <span>BioPort</span> — Designed with 🧬 &amp; ❤️
+          </p>
+          <div class="footer-links">
+            <a href="#hero">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
